@@ -1,20 +1,21 @@
-Automatic Attendance Taker using Tkinter
-This project is an Automatic Attendance Taker built using Tkinter, a Python library for creating graphical user interfaces (GUIs). The application simplifies the process of taking attendance by automatically recording the presence of individuals based on user input.
+<img src="docs/banner.png" alt="Attendance Desktop App: Screens for a face recognition attendance system." width="100%">
 
-Project Overview
-The Automatic Attendance Taker application provides a simple interface to manage and record attendance for a class or meeting. The application is designed to:
+The interface for a desktop attendance system, built with Tkinter: a main menu with picture buttons and a student details form.
 
-Allow users to enter participant names: Users can add participant names to the system.
-Mark attendance: Users can select from a list of participants to mark their attendance for the session.
-Display attendance records: The system will show the attendance for the current session.
-The GUI application uses Tkinter for the interface, providing buttons, entry fields, and a listbox to interact with the attendance system.
+**Built with:** Python, Tkinter, Pillow
 
-Key Features
-Participant Name Input: Users can input the names of participants into the system.
-Attendance Marking: Attendance is marked by selecting participants from a list.
-Attendance Display: The system displays a list of participants along with their attendance status for the session.
-Simple Interface: A clean and easy-to-use interface built using Tkinter widgets.
-Technologies Used
-Tkinter: For creating the GUI.
-Python: The core programming language.
-Pandas (optional, for advanced features): Could be used to save and load attendance data in a more structured format (e.g., CSV files).
+| File | What it does |
+|---|---|
+| `main.py` | The main window |
+| `student.py` | The student details form |
+
+## Status
+
+An early prototype of the screens only. `student.py` is unfinished and doesn't run yet, and the image paths in the code point to my own computer, so change them before running `main.py`.
+
+The working face recognition project is [attendance-controller-](https://github.com/saugnik/attendance-controller-).
+
+
+---
+
+Built by [Saugnik Aich](https://github.com/saugnik) · [LinkedIn](https://www.linkedin.com/in/saugnik-aich-8a4323281/)
